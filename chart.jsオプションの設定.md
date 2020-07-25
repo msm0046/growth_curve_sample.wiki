@@ -2,7 +2,7 @@
 [chart.js　棒グラフ　オプション色々](https://qiita.com/masatatsu/items/a311e88f19eecd8f47ab)
 
 ## 実装したオプション
-`app/assets/JavaScripts/growth_curve_sample.coffee`
+ディレクトリ`app/assets/JavaScripts/growth_curve_sample.coffee`
 
 **グラフのタイプ**
 
